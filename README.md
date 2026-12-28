@@ -1,5 +1,7 @@
 # Myla's Zombie Apocalypse
 
+[Play Myla’s Zombie Apocalypse](https://amberroseio.github.io/myla-zombie-game/)
+
 A cartoon browser game about a magical world. You walk and jump in 2D, and you travel between the places on 3D roads. Open `index.html` in a browser with WebGL 2. There is nothing to install or build.
 
 **The world.** Seven places, and each kind of people has its own kind of house: villagers in the town, elves under grass domes, fairies in tree houses, deer people in lodges, talking animals in burrows, good monsters in caves, and a wizard in a tower on the edge of the mountains. Walk to a signpost and choose a place on the map.
